@@ -1,0 +1,23 @@
+/* Calm atlas: crisp SVG geometry, steady borders and clear interaction states. */
+.experience-shell #workspace{border-color:#34454e;box-shadow:0 12px 36px #24372b14!important}
+.experience-shell .map-scroller{background:#182a35;perspective:none;contain:paint}
+.map-scroller #map{transform:none!important;will-change:auto;filter:none!important;shape-rendering:geometricPrecision}
+.experience-shell .map-top,.experience-shell .map-bottom{background:#14232d;backdrop-filter:none}
+.map-panel::before,.map-panel::after,#map .graticule,#map .atlas-coast,.atlas-shortcuts{display:none}
+#map.map-ready .region-shape{fill:#354c57;stroke:#738b94;stroke-width:.75px;vector-effect:non-scaling-stroke;opacity:1;animation:none!important;transform:none!important;filter:none!important;transition:fill .16s ease,stroke .16s ease}
+#map.map-ready .region-shape.has-objects{fill:#829d9d;stroke:#b5c9c9;stroke-width:.85px}
+#map.map-ready .region-shape.is-disputed{stroke-dasharray:3px 2px}
+#map.map-ready .region-shape:hover,#map.map-ready .region-shape:focus-visible,#map.map-ready .region-shape.is-hovered{fill:#e4c486;stroke:#fff0cc;stroke-width:1.7px;opacity:1}
+#map.map-ready .region-shape.is-selected{fill:#d3a858;stroke:#fff0cc;stroke-width:2px;opacity:1}
+#map.map-ready .region-shape.is-selected:hover,#map.map-ready .region-shape.is-selected:focus-visible{fill:#ebc77e}
+#map.only-work .region-shape:not(.has-objects):not(.is-selected):not(.is-hovered):not(:hover):not(:focus-visible){opacity:.3}
+#map .atlas-rivers{opacity:0;transition:opacity .2s}
+#map.atlas-close .atlas-rivers{opacity:.2}
+#map .atlas-rivers path{stroke:#b1d3de;stroke-width:.6px;vector-effect:non-scaling-stroke}
+#map .map-labels{animation:none;opacity:1}
+#map .map-labels text{fill:#f3f6f5;stroke:#203540;stroke-width:3px;vector-effect:non-scaling-stroke;font-weight:550;letter-spacing:0;paint-order:stroke;stroke-linejoin:round}
+.experience-shell .map-tools{background:#20343f;border-color:#50636c;box-shadow:none;backdrop-filter:none}
+.map-bottom .map-legend i{background:#829d9d;border-color:#b5c9c9}
+.map-bottom .map-legend .legend-empty{background:#354c57;border-color:#738b94}
+.map-bottom .map-legend .legend-selected{background:#d3a858;border-color:#fff0cc}
+@media(prefers-reduced-motion:reduce){#map .region-shape,#map .atlas-rivers{transition:none}}

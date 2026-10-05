@@ -1,16 +1,16 @@
 'use strict';
-// A fixed SVG viewport with a single composited camera layer.
+// Repaint vector geometry through the SVG viewBox at every camera scale.
 setupMapMotion = function () {
   const map=$('map'), stage=$('map-scroll');
   const home=map.getAttribute('viewBox').split(/\s+/).map(Number);
   let current={x:0,y:0,k:1}, target={...current}, raf=0, previous=0;
   let gesture=null, pointers=new Map(), geometry=null;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  map.style.setProperty('transform-origin','0 0');
+  map.style.removeProperty('transform');
   const measure=()=>{const r=stage.getBoundingClientRect();const s=Math.min(r.width/home[2],r.height/home[3]);geometry={r,s,ox:(r.width-home[2]*s)/2,oy:(r.height-home[3]*s)/2};};
   measure();
   const bound=v=>{const r=geometry.r;return {k:Math.max(1,Math.min(8,v.k)),x:Math.min(0,Math.max(r.width*(1-v.k),v.x)),y:Math.min(0,Math.max(r.height*(1-v.k),v.y))};};
-  const paint=()=>{map.style.setProperty('--atlas-stroke',1/current.k);map.classList.toggle('atlas-close',current.k>=2.5);map.style.setProperty('transform',`translate3d(${current.x}px,${current.y}px,0) scale(${current.k})`,'important');$('zoom-value').textContent=Math.round(current.k*100)+'%';$('zoom-out').disabled=current.k<=1.001;$('zoom-in').disabled=current.k>=7.999;};
+  const paint=()=>{const {s,ox,oy}=geometry;if(!s)return;const k=current.k;map.setAttribute('viewBox',[home[0]-(current.x+ox*(k-1))/(s*k),home[1]-(current.y+oy*(k-1))/(s*k),home[2]/k,home[3]/k].join(' '));map.style.setProperty('--atlas-stroke',1);map.classList.toggle('atlas-close',k>=2.5);$('zoom-value').textContent=Math.round(k*100)+'%';$('zoom-out').disabled=k<=1.001;$('zoom-in').disabled=k>=7.999;};
   const moving=on=>{stage.classList.toggle('camera-moving',on);if(!on)layoutLabels();};
   const frame=now=>{const dt=Math.min(40,now-(previous||now-16));previous=now;const a=reduced?1:1-Math.exp(-dt/45);for(const key of ['x','y','k'])current[key]+=(target[key]-current[key])*a;const done=Math.abs(current.x-target.x)<.08&&Math.abs(current.y-target.y)<.08&&Math.abs(current.k-target.k)<.0002;if(done)current={...target};paint();if(done){raf=0;previous=0;moving(false);}else raf=requestAnimationFrame(frame);};
   const move=(v,smooth=true)=>{target=bound(v);if(!smooth){cancelAnimationFrame(raf);raf=0;previous=0;current={...target};paint();moving(false);return;}moving(true);if(!raf)raf=requestAnimationFrame(frame);};
