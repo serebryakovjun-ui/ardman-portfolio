@@ -1,5 +1,1097 @@
 [
   {
+    "id": "ardman26-1031b",
+    "title": "Входная группа · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-10",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/1031b/01.webp"
+    ]
+  },
+  {
+    "id": "ardman26-1031a",
+    "title": "Детская и футбольная площадки · Самара",
+    "city": "Самара",
+    "region": "Самарская область",
+    "completedAt": "2026-10",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/1031a/01.webp",
+      "assets/ardman-2026/1031a/02.webp",
+      "assets/ardman-2026/1031a/03.webp",
+      "assets/ardman-2026/1031a/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-1030",
+    "title": "Спортивная зона на ул. Верхнепечёрской · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-10",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство под ключ универсальной спортивной площадки, воркаут-площадки и зоны отдыха.",
+    "photos": [
+      "assets/ardman-2026/1030/01.webp",
+      "assets/ardman-2026/1030/02.webp",
+      "assets/ardman-2026/1030/03.webp",
+      "assets/ardman-2026/1030/04.webp",
+      "assets/ardman-2026/1030/05.webp",
+      "assets/ardman-2026/1030/06.webp",
+      "assets/ardman-2026/1030/07.webp",
+      "assets/ardman-2026/1030/08.webp",
+      "assets/ardman-2026/1030/09.webp"
+    ]
+  },
+  {
+    "id": "ardman26-1026",
+    "title": "Беговые дорожки и универсальная площадка · Арзамас",
+    "city": "Арзамас",
+    "region": "Нижегородская область",
+    "completedAt": "2026-10",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия на беговых дорожках и универсальной спортивной площадке.",
+    "photos": [
+      "assets/ardman-2026/1026/01.webp",
+      "assets/ardman-2026/1026/02.webp",
+      "assets/ardman-2026/1026/03.webp",
+      "assets/ardman-2026/1026/04.webp",
+      "assets/ardman-2026/1026/05.webp",
+      "assets/ardman-2026/1026/06.webp",
+      "assets/ardman-2026/1026/07.webp",
+      "assets/ardman-2026/1026/08.webp",
+      "assets/ardman-2026/1026/09.webp",
+      "assets/ardman-2026/1026/10.webp",
+      "assets/ardman-2026/1026/11.webp"
+    ]
+  },
+  {
+    "id": "ardman26-1022",
+    "title": "Детская площадка на ул. Семашко · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-10",
+    "coating": "CRUMB color",
+    "description": "Устройство покрытия CRUMB color из каучуковой крошки на детской площадке строящегося жилого дома.",
+    "photos": [
+      "assets/ardman-2026/1022/01.webp",
+      "assets/ardman-2026/1022/02.webp",
+      "assets/ardman-2026/1022/03.webp",
+      "assets/ardman-2026/1022/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-1014",
+    "title": "Детские площадки в детских садах · 14.10 · Энгельс",
+    "city": "Энгельс",
+    "region": "Саратовская область",
+    "completedAt": "2026-10",
+    "coating": "GUMBIT",
+    "description": "ГК «АРДМАН» приняла участие в проекте Вячеслава Володина «Ремонт дворов детсадов» и выполнила работы по устройству резинового покрытия GUMBIT на детских площадках в Энгельсе.",
+    "photos": [
+      "assets/ardman-2026/1014/01.webp",
+      "assets/ardman-2026/1014/02.webp",
+      "assets/ardman-2026/1014/03.webp",
+      "assets/ardman-2026/1014/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-1010",
+    "title": "Детская площадка · Самара",
+    "city": "Самара",
+    "region": "Самарская область",
+    "completedAt": "2026-10",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/1010/01.webp",
+      "assets/ardman-2026/1010/02.webp",
+      "assets/ardman-2026/1010/03.webp"
+    ]
+  },
+  {
+    "id": "ardman26-1006",
+    "title": "Беговая дорожка школы № 19 · Заволжье",
+    "city": "Заволжье",
+    "region": "Нижегородская область",
+    "completedAt": "2026-10",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство беговой дорожки на территории школы № 19 с углублённым изучением отдельных предметов.",
+    "photos": [
+      "assets/ardman-2026/1006/01.webp",
+      "assets/ardman-2026/1006/02.webp",
+      "assets/ardman-2026/1006/03.webp",
+      "assets/ardman-2026/1006/04.webp",
+      "assets/ardman-2026/1006/05.webp",
+      "assets/ardman-2026/1006/06.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0930",
+    "title": "Входные группы здания ГУ МВД · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-09",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия на входных группах здания ГУ МВД России по Нижегородской области.",
+    "photos": [
+      "assets/ardman-2026/0930/01.webp",
+      "assets/ardman-2026/0930/02.webp",
+      "assets/ardman-2026/0930/03.webp",
+      "assets/ardman-2026/0930/04.webp",
+      "assets/ardman-2026/0930/05.webp",
+      "assets/ardman-2026/0930/06.webp",
+      "assets/ardman-2026/0930/07.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0929",
+    "title": "Детские площадки в детских садах · 29.09 · Энгельс",
+    "city": "Энгельс",
+    "region": "Саратовская область",
+    "completedAt": "2026-09",
+    "coating": "GUMBIT",
+    "description": "ГК «АРДМАН» приняла участие в проекте Вячеслава Володина «Ремонт дворов детсадов» и выполнила работы по устройству резинового покрытия GUMBIT на детских площадках в Энгельсе.",
+    "photos": [
+      "assets/ardman-2026/0929/01.webp",
+      "assets/ardman-2026/0929/02.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0927",
+    "title": "Детские площадки в детских садах · 27.09 · Энгельс",
+    "city": "Энгельс",
+    "region": "Саратовская область",
+    "completedAt": "2026-09",
+    "coating": "GUMBIT",
+    "description": "ГК «АРДМАН» приняла участие в проекте Вячеслава Володина «Ремонт дворов детсадов» и выполнила работы по устройству резинового покрытия GUMBIT на детских площадках в Энгельсе.",
+    "photos": [
+      "assets/ardman-2026/0927/01.webp",
+      "assets/ardman-2026/0927/02.webp",
+      "assets/ardman-2026/0927/03.webp",
+      "assets/ardman-2026/0927/04.webp",
+      "assets/ardman-2026/0927/05.webp",
+      "assets/ardman-2026/0927/06.webp",
+      "assets/ardman-2026/0927/07.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0927m",
+    "title": "Спортивная площадка · Мезень",
+    "city": "Мезень",
+    "region": "Архангельская область",
+    "completedAt": "2026-09",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0927m/01.webp",
+      "assets/ardman-2026/0927m/02.webp",
+      "assets/ardman-2026/0927m/03.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0926",
+    "title": "Детские площадки в детских садах · 26.09 · Энгельс",
+    "city": "Энгельс",
+    "region": "Саратовская область",
+    "completedAt": "2026-09",
+    "coating": "GUMBIT",
+    "description": "ГК «АРДМАН» приняла участие в проекте Вячеслава Володина «Ремонт дворов детсадов» и выполнила работы по устройству резинового покрытия GUMBIT на детских площадках в Энгельсе.",
+    "photos": [
+      "assets/ardman-2026/0926/01.webp",
+      "assets/ardman-2026/0926/02.webp",
+      "assets/ardman-2026/0926/03.webp",
+      "assets/ardman-2026/0926/04.webp",
+      "assets/ardman-2026/0926/05.webp",
+      "assets/ardman-2026/0926/06.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0924s",
+    "title": "Детская и спортивная площадки · Самара",
+    "city": "Самара",
+    "region": "Самарская область",
+    "completedAt": "2026-09",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0924s/01.webp",
+      "assets/ardman-2026/0924s/02.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0924",
+    "title": "Детские площадки в детских садах · 24.09 · Энгельс",
+    "city": "Энгельс",
+    "region": "Саратовская область",
+    "completedAt": "2026-09",
+    "coating": "GUMBIT",
+    "description": "ГК «АРДМАН» приняла участие в проекте Вячеслава Володина «Ремонт дворов детсадов» и выполнила работы по устройству резинового покрытия GUMBIT на детских площадках в Энгельсе.",
+    "photos": [
+      "assets/ardman-2026/0924/01.webp",
+      "assets/ardman-2026/0924/02.webp",
+      "assets/ardman-2026/0924/03.webp",
+      "assets/ardman-2026/0924/04.webp",
+      "assets/ardman-2026/0924/05.webp",
+      "assets/ardman-2026/0924/06.webp",
+      "assets/ardman-2026/0924/07.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0922b",
+    "title": "Игровая площадка у жилого дома · Самара",
+    "city": "Самара",
+    "region": "Самарская область",
+    "completedAt": "2026-09",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0922b/01.webp",
+      "assets/ardman-2026/0922b/02.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0922a",
+    "title": "Детские и спортивная площадки · Северодвинск",
+    "city": "Северодвинск",
+    "region": "Архангельская область",
+    "completedAt": "2026-09",
+    "coating": "GUMBIT CRG",
+    "description": "Устройство резинового покрытия GUMBIT из предварительно окрашенной резиновой крошки (CRG). Фотографии от 22 сентября и 16 октября 2026 года.",
+    "photos": [
+      "assets/ardman-2026/0922a/01.webp",
+      "assets/ardman-2026/0922a/02.webp",
+      "assets/ardman-2026/0922a/03.webp",
+      "assets/ardman-2026/0922a/04.webp",
+      "assets/ardman-2026/0922a/05.webp",
+      "assets/ardman-2026/0922a/06.webp",
+      "assets/ardman-2026/0922a/07.webp",
+      "assets/ardman-2026/0922a/08.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0914",
+    "title": "Детская площадка с игровым комплексом · Самара",
+    "city": "Самара",
+    "region": "Самарская область",
+    "completedAt": "2026-09",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0914/01.webp",
+      "assets/ardman-2026/0914/02.webp",
+      "assets/ardman-2026/0914/03.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0912",
+    "title": "Детская площадка во дворе · Самара",
+    "city": "Самара",
+    "region": "Самарская область",
+    "completedAt": "2026-09",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0912/01.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0910",
+    "title": "Детская площадка с синим покрытием · Самара",
+    "city": "Самара",
+    "region": "Самарская область",
+    "completedAt": "2026-09",
+    "coating": "CRUMB standart",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0910/01.webp",
+      "assets/ardman-2026/0910/02.webp",
+      "assets/ardman-2026/0910/03.webp",
+      "assets/ardman-2026/0910/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0907",
+    "title": "Детские площадки в детских садах · 07.09 · Энгельс",
+    "city": "Энгельс",
+    "region": "Саратовская область",
+    "completedAt": "2026-09",
+    "coating": "GUMBIT",
+    "description": "ГК «АРДМАН» приняла участие в проекте Вячеслава Володина «Ремонт дворов детсадов» и выполнила работы по устройству резинового покрытия GUMBIT на детских площадках в Энгельсе.",
+    "photos": [
+      "assets/ardman-2026/0907/01.webp",
+      "assets/ardman-2026/0907/02.webp",
+      "assets/ardman-2026/0907/03.webp",
+      "assets/ardman-2026/0907/04.webp",
+      "assets/ardman-2026/0907/05.webp",
+      "assets/ardman-2026/0907/06.webp",
+      "assets/ardman-2026/0907/07.webp",
+      "assets/ardman-2026/0907/08.webp",
+      "assets/ardman-2026/0907/09.webp",
+      "assets/ardman-2026/0907/10.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0901",
+    "title": "Универсальная спортивная площадка · Новочебоксарск",
+    "city": "Новочебоксарск",
+    "region": "Чувашия",
+    "completedAt": "2026-09",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство универсальной спортивной площадки.",
+    "photos": [
+      "assets/ardman-2026/0901/01.webp",
+      "assets/ardman-2026/0901/02.webp",
+      "assets/ardman-2026/0901/03.webp",
+      "assets/ardman-2026/0901/04.webp",
+      "assets/ardman-2026/0901/05.webp",
+      "assets/ardman-2026/0901/06.webp",
+      "assets/ardman-2026/0901/07.webp",
+      "assets/ardman-2026/0901/08.webp",
+      "assets/ardman-2026/0901/09.webp",
+      "assets/ardman-2026/0901/10.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0827",
+    "title": "Спортивная площадка · Сосногорск",
+    "city": "Сосногорск",
+    "region": "Республика Коми",
+    "completedAt": "2026-08",
+    "coating": "CRUMB standart",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0827/01.webp",
+      "assets/ardman-2026/0827/02.webp",
+      "assets/ardman-2026/0827/03.webp",
+      "assets/ardman-2026/0827/04.webp",
+      "assets/ardman-2026/0827/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0822",
+    "title": "Спортивная площадка · Котлас",
+    "city": "Котлас",
+    "region": "Архангельская область",
+    "completedAt": "2026-08",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0822/01.webp",
+      "assets/ardman-2026/0822/02.webp",
+      "assets/ardman-2026/0822/03.webp",
+      "assets/ardman-2026/0822/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0821e",
+    "title": "Спортивная площадка · Елховка",
+    "city": "Елховка",
+    "region": "Нижегородская область",
+    "completedAt": "2026-08",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0821e/01.webp",
+      "assets/ardman-2026/0821e/02.webp",
+      "assets/ardman-2026/0821e/03.webp",
+      "assets/ardman-2026/0821e/04.webp",
+      "assets/ardman-2026/0821e/05.webp",
+      "assets/ardman-2026/0821e/06.webp",
+      "assets/ardman-2026/0821e/07.webp",
+      "assets/ardman-2026/0821e/08.webp",
+      "assets/ardman-2026/0821e/09.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0821s",
+    "title": "Детская площадка во дворе жилого дома · Самара",
+    "city": "Самара",
+    "region": "Самарская область",
+    "completedAt": "2026-08",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0821s/01.webp",
+      "assets/ardman-2026/0821s/02.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0821",
+    "title": "Детские площадки в детских садах · 21.08 · Энгельс",
+    "city": "Энгельс",
+    "region": "Саратовская область",
+    "completedAt": "2026-08",
+    "coating": "GUMBIT",
+    "description": "ГК «АРДМАН» приняла участие в проекте Вячеслава Володина «Ремонт дворов детсадов» и выполнила работы по устройству резинового покрытия GUMBIT на детских площадках в Энгельсе.",
+    "photos": [
+      "assets/ardman-2026/0821/01.webp",
+      "assets/ardman-2026/0821/02.webp",
+      "assets/ardman-2026/0821/03.webp",
+      "assets/ardman-2026/0821/04.webp",
+      "assets/ardman-2026/0821/05.webp",
+      "assets/ardman-2026/0821/06.webp",
+      "assets/ardman-2026/0821/07.webp",
+      "assets/ardman-2026/0821/08.webp",
+      "assets/ardman-2026/0821/09.webp",
+      "assets/ardman-2026/0821/10.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0820",
+    "title": "Детские площадки в детских садах · 20.08 · Энгельс",
+    "city": "Энгельс",
+    "region": "Саратовская область",
+    "completedAt": "2026-08",
+    "coating": "GUMBIT",
+    "description": "ГК «АРДМАН» приняла участие в проекте Вячеслава Володина «Ремонт дворов детсадов» и выполнила работы по устройству резинового покрытия GUMBIT на детских площадках в Энгельсе.",
+    "photos": [
+      "assets/ardman-2026/0820/01.webp",
+      "assets/ardman-2026/0820/02.webp",
+      "assets/ardman-2026/0820/03.webp",
+      "assets/ardman-2026/0820/04.webp",
+      "assets/ardman-2026/0820/05.webp",
+      "assets/ardman-2026/0820/06.webp",
+      "assets/ardman-2026/0820/07.webp",
+      "assets/ardman-2026/0820/08.webp",
+      "assets/ardman-2026/0820/09.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0819",
+    "title": "Беговые дорожки · Северодвинск",
+    "city": "Северодвинск",
+    "region": "Архангельская область",
+    "completedAt": "2026-08",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0819/01.webp",
+      "assets/ardman-2026/0819/02.webp",
+      "assets/ardman-2026/0819/03.webp",
+      "assets/ardman-2026/0819/04.webp",
+      "assets/ardman-2026/0819/05.webp",
+      "assets/ardman-2026/0819/06.webp",
+      "assets/ardman-2026/0819/07.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0818",
+    "title": "Детские площадки в детских садах · 18.08 · Энгельс",
+    "city": "Энгельс",
+    "region": "Саратовская область",
+    "completedAt": "2026-08",
+    "coating": "GUMBIT",
+    "description": "ГК «АРДМАН» приняла участие в проекте Вячеслава Володина «Ремонт дворов детсадов» и выполнила работы по устройству резинового покрытия GUMBIT на детских площадках в Энгельсе.",
+    "photos": [
+      "assets/ardman-2026/0818/01.webp",
+      "assets/ardman-2026/0818/02.webp",
+      "assets/ardman-2026/0818/03.webp",
+      "assets/ardman-2026/0818/04.webp",
+      "assets/ardman-2026/0818/05.webp",
+      "assets/ardman-2026/0818/06.webp",
+      "assets/ardman-2026/0818/07.webp",
+      "assets/ardman-2026/0818/08.webp",
+      "assets/ardman-2026/0818/09.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0817",
+    "title": "Входная группа · Северодвинск",
+    "city": "Северодвинск",
+    "region": "Архангельская область",
+    "completedAt": "2026-08",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0817/01.webp",
+      "assets/ardman-2026/0817/02.webp",
+      "assets/ardman-2026/0817/03.webp",
+      "assets/ardman-2026/0817/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0816b",
+    "title": "Спортивные площадки · Северодвинск",
+    "city": "Северодвинск",
+    "region": "Архангельская область",
+    "completedAt": "2026-08",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0816b/01.webp",
+      "assets/ardman-2026/0816b/02.webp",
+      "assets/ardman-2026/0816b/03.webp",
+      "assets/ardman-2026/0816b/04.webp",
+      "assets/ardman-2026/0816b/05.webp",
+      "assets/ardman-2026/0816b/06.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0816a",
+    "title": "Спортивная площадка · Запрудное",
+    "city": "Запрудное",
+    "region": "Нижегородская область",
+    "completedAt": "2026-08",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0816a/01.webp",
+      "assets/ardman-2026/0816a/02.webp",
+      "assets/ardman-2026/0816a/03.webp",
+      "assets/ardman-2026/0816a/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0812",
+    "title": "Спортивная площадка · Архангельск",
+    "city": "Архангельск",
+    "region": "Архангельская область",
+    "completedAt": "2026-08",
+    "coating": "CRUMB standart",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0812/01.webp",
+      "assets/ardman-2026/0812/02.webp",
+      "assets/ardman-2026/0812/03.webp",
+      "assets/ardman-2026/0812/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0811",
+    "title": "Спортивный комплекс МОУ СШ № 75 · Волгоград",
+    "city": "Волгоград",
+    "region": "Волгоградская область",
+    "completedAt": "2026-08",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия на территории школьного стадиона, включая беговые дорожки и спортивные площадки.",
+    "photos": [
+      "assets/ardman-2026/0811/01.webp",
+      "assets/ardman-2026/0811/02.webp",
+      "assets/ardman-2026/0811/03.webp",
+      "assets/ardman-2026/0811/04.webp",
+      "assets/ardman-2026/0811/05.webp",
+      "assets/ardman-2026/0811/06.webp",
+      "assets/ardman-2026/0811/07.webp",
+      "assets/ardman-2026/0811/08.webp",
+      "assets/ardman-2026/0811/09.webp",
+      "assets/ardman-2026/0811/10.webp",
+      "assets/ardman-2026/0811/11.webp",
+      "assets/ardman-2026/0811/12.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0806",
+    "title": "Детские площадки · Архангельск",
+    "city": "Архангельск",
+    "region": "Архангельская область",
+    "completedAt": "2026-08",
+    "coating": "CRUMB standart",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0806/01.webp",
+      "assets/ardman-2026/0806/02.webp",
+      "assets/ardman-2026/0806/03.webp",
+      "assets/ardman-2026/0806/04.webp",
+      "assets/ardman-2026/0806/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0804",
+    "title": "Детская площадка · Волгоград",
+    "city": "Волгоград",
+    "region": "Волгоградская область",
+    "completedAt": "2026-08",
+    "coating": "CRUMB standart",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0804/01.webp",
+      "assets/ardman-2026/0804/02.webp",
+      "assets/ardman-2026/0804/03.webp",
+      "assets/ardman-2026/0804/04.webp",
+      "assets/ardman-2026/0804/05.webp",
+      "assets/ardman-2026/0804/06.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0802",
+    "title": "Детская площадка ЖК «Янтарный» · Саранск",
+    "city": "Саранск",
+    "region": "Республика Мордовия",
+    "completedAt": "2026-08",
+    "coating": "GUMBIT child",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0802/01.webp",
+      "assets/ardman-2026/0802/02.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0723",
+    "title": "Хоккейная коробка МАОУ «Лицей № 180» · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-07",
+    "coating": "",
+    "description": "Модернизация хоккейной коробки на территории лицея.",
+    "photos": [
+      "assets/ardman-2026/0723/01.webp",
+      "assets/ardman-2026/0723/02.webp",
+      "assets/ardman-2026/0723/03.webp",
+      "assets/ardman-2026/0723/04.webp",
+      "assets/ardman-2026/0723/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0722",
+    "title": "Игровая площадка с песочницей · Самарская область",
+    "city": "",
+    "region": "Самарская область",
+    "completedAt": "2026-07",
+    "coating": "GUMBIT standart",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0722/01.webp",
+      "assets/ardman-2026/0722/02.webp",
+      "assets/ardman-2026/0722/03.webp",
+      "assets/ardman-2026/0722/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0718",
+    "title": "Воркаут-площадка и беговая дорожка школы № 129 · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-07",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство воркаут-площадки и беговой дорожки.",
+    "photos": [
+      "assets/ardman-2026/0718/01.webp",
+      "assets/ardman-2026/0718/02.webp",
+      "assets/ardman-2026/0718/03.webp",
+      "assets/ardman-2026/0718/04.webp",
+      "assets/ardman-2026/0718/05.webp",
+      "assets/ardman-2026/0718/06.webp",
+      "assets/ardman-2026/0718/07.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0713",
+    "title": "Детская игровая площадка · Самарская область",
+    "city": "",
+    "region": "Самарская область",
+    "completedAt": "2026-07",
+    "coating": "GUMBIT standart",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0713/01.webp",
+      "assets/ardman-2026/0713/02.webp",
+      "assets/ardman-2026/0713/03.webp",
+      "assets/ardman-2026/0713/04.webp",
+      "assets/ardman-2026/0713/05.webp",
+      "assets/ardman-2026/0713/06.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0710",
+    "title": "Детская площадка · Самарская область",
+    "city": "",
+    "region": "Самарская область",
+    "completedAt": "2026-07",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0710/01.webp",
+      "assets/ardman-2026/0710/02.webp",
+      "assets/ardman-2026/0710/03.webp",
+      "assets/ardman-2026/0710/04.webp",
+      "assets/ardman-2026/0710/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0708",
+    "title": "Веранда на дебаркадере · КП «Дружба»",
+    "city": "КП «Дружба»",
+    "region": "Нижегородская область",
+    "completedAt": "2026-07",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство покрытия веранды на дебаркадере в Городецком районе.",
+    "photos": [
+      "assets/ardman-2026/0708/01.webp",
+      "assets/ardman-2026/0708/02.webp",
+      "assets/ardman-2026/0708/03.webp",
+      "assets/ardman-2026/0708/04.webp",
+      "assets/ardman-2026/0708/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0706",
+    "title": "Детская площадка · Кочкурово",
+    "city": "Кочкурово",
+    "region": "Регион уточняется",
+    "completedAt": "2026-07",
+    "coating": "CRUMB standart",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0706/01.webp",
+      "assets/ardman-2026/0706/02.webp",
+      "assets/ardman-2026/0706/03.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0630",
+    "title": "Территория дома ребёнка · Дзержинск",
+    "city": "Дзержинск",
+    "region": "Нижегородская область",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0630/01.webp",
+      "assets/ardman-2026/0630/02.webp",
+      "assets/ardman-2026/0630/03.webp",
+      "assets/ardman-2026/0630/04.webp",
+      "assets/ardman-2026/0630/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0627",
+    "title": "Входные группы и дорожки · Курцево",
+    "city": "Курцево",
+    "region": "Нижегородская область",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0627/01.webp",
+      "assets/ardman-2026/0627/02.webp",
+      "assets/ardman-2026/0627/03.webp",
+      "assets/ardman-2026/0627/04.webp",
+      "assets/ardman-2026/0627/05.webp",
+      "assets/ardman-2026/0627/06.webp",
+      "assets/ardman-2026/0627/07.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0626b",
+    "title": "Придомовая территория · КП «Владыкино»",
+    "city": "КП «Владыкино»",
+    "region": "Нижегородская область",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0626b/01.webp",
+      "assets/ardman-2026/0626b/02.webp",
+      "assets/ardman-2026/0626b/03.webp",
+      "assets/ardman-2026/0626b/04.webp",
+      "assets/ardman-2026/0626b/05.webp",
+      "assets/ardman-2026/0626b/06.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0626a",
+    "title": "Детская и спортивная площадка · Рузаевка",
+    "city": "Рузаевка",
+    "region": "Республика Мордовия",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0626a/01.webp",
+      "assets/ardman-2026/0626a/02.webp",
+      "assets/ardman-2026/0626a/03.webp",
+      "assets/ardman-2026/0626a/04.webp",
+      "assets/ardman-2026/0626a/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0625",
+    "title": "Воркаут-площадка школы № 124 · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство воркаут-площадки на территории школы.",
+    "photos": [
+      "assets/ardman-2026/0625/01.webp",
+      "assets/ardman-2026/0625/02.webp",
+      "assets/ardman-2026/0625/03.webp",
+      "assets/ardman-2026/0625/04.webp",
+      "assets/ardman-2026/0625/05.webp",
+      "assets/ardman-2026/0625/06.webp",
+      "assets/ardman-2026/0625/07.webp",
+      "assets/ardman-2026/0625/08.webp",
+      "assets/ardman-2026/0625/09.webp",
+      "assets/ardman-2026/0625/10.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0624",
+    "title": "Спортивная площадка детского сада № 33 · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство спортивной площадки на территории детского сада.",
+    "photos": [
+      "assets/ardman-2026/0624/01.webp",
+      "assets/ardman-2026/0624/02.webp",
+      "assets/ardman-2026/0624/03.webp",
+      "assets/ardman-2026/0624/04.webp",
+      "assets/ardman-2026/0624/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0623",
+    "title": "Беговая дорожка школы № 42 · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство беговой дорожки на территории школы.",
+    "photos": [
+      "assets/ardman-2026/0623/01.webp",
+      "assets/ardman-2026/0623/02.webp",
+      "assets/ardman-2026/0623/03.webp",
+      "assets/ardman-2026/0623/04.webp",
+      "assets/ardman-2026/0623/05.webp",
+      "assets/ardman-2026/0623/06.webp",
+      "assets/ardman-2026/0623/07.webp",
+      "assets/ardman-2026/0623/08.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0622",
+    "title": "Школьная беговая дорожка на ул. Чапаева, 64 · Дзержинск",
+    "city": "Дзержинск",
+    "region": "Нижегородская область",
+    "completedAt": "2026-06",
+    "coating": "CRUMB standart",
+    "description": "Устройство резинового покрытия на беговой дорожке.",
+    "photos": [
+      "assets/ardman-2026/0622/01.webp",
+      "assets/ardman-2026/0622/02.webp",
+      "assets/ardman-2026/0622/03.webp",
+      "assets/ardman-2026/0622/04.webp",
+      "assets/ardman-2026/0622/05.webp",
+      "assets/ardman-2026/0622/06.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0612",
+    "title": "Игровая и спортивная площадка · Лаптево",
+    "city": "Лаптево",
+    "region": "Нижегородская область",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство детской игровой и спортивной площадки.",
+    "photos": [
+      "assets/ardman-2026/0612/01.webp",
+      "assets/ardman-2026/0612/02.webp",
+      "assets/ardman-2026/0612/03.webp",
+      "assets/ardman-2026/0612/04.webp",
+      "assets/ardman-2026/0612/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0606",
+    "title": "Детская площадка · Ульяновск",
+    "city": "Ульяновск",
+    "region": "Ульяновская область",
+    "completedAt": "2026-06",
+    "coating": "GUMBIT CRG",
+    "description": "Устройство покрытия GUMBIT из предварительно окрашенной резиновой крошки.",
+    "photos": [
+      "assets/ardman-2026/0606/01.webp",
+      "assets/ardman-2026/0606/02.webp",
+      "assets/ardman-2026/0606/03.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0604",
+    "title": "Игровая площадка · Самара",
+    "city": "Самара",
+    "region": "Самарская область",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0604/01.webp",
+      "assets/ardman-2026/0604/02.webp",
+      "assets/ardman-2026/0604/03.webp",
+      "assets/ardman-2026/0604/04.webp",
+      "assets/ardman-2026/0604/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0601",
+    "title": "Детская площадка · Первомайское",
+    "city": "Первомайское",
+    "region": "Нижегородская область",
+    "completedAt": "2026-06",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0601/01.webp",
+      "assets/ardman-2026/0601/02.webp",
+      "assets/ardman-2026/0601/03.webp",
+      "assets/ardman-2026/0601/04.webp",
+      "assets/ardman-2026/0601/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0530",
+    "title": "Спортивная зона лицея № 87 · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-05",
+    "coating": "CRUMB standart",
+    "description": "Замена резинового покрытия и устройство ограждения.",
+    "photos": [
+      "assets/ardman-2026/0530/01.webp",
+      "assets/ardman-2026/0530/02.webp",
+      "assets/ardman-2026/0530/03.webp",
+      "assets/ardman-2026/0530/04.webp",
+      "assets/ardman-2026/0530/05.webp",
+      "assets/ardman-2026/0530/06.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0528",
+    "title": "Беговая дорожка и воркаут-площадка школы № 14 · Балахна",
+    "city": "Балахна",
+    "region": "Нижегородская область",
+    "completedAt": "2026-05",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство беговой дорожки и воркаут-площадки.",
+    "photos": [
+      "assets/ardman-2026/0528/01.webp",
+      "assets/ardman-2026/0528/02.webp",
+      "assets/ardman-2026/0528/03.webp",
+      "assets/ardman-2026/0528/04.webp",
+      "assets/ardman-2026/0528/05.webp",
+      "assets/ardman-2026/0528/06.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0525",
+    "title": "Универсальная спортивная площадка школы № 149 · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-05",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство универсальной спортивной площадки под ключ.",
+    "photos": [
+      "assets/ardman-2026/0525/01.webp",
+      "assets/ardman-2026/0525/02.webp",
+      "assets/ardman-2026/0525/03.webp",
+      "assets/ardman-2026/0525/04.webp",
+      "assets/ardman-2026/0525/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0524",
+    "title": "Спортивная площадка школы № 156 · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-05",
+    "coating": "Резиновое покрытие",
+    "description": "Строительство спортивной площадки под ключ.",
+    "photos": [
+      "assets/ardman-2026/0524/01.webp",
+      "assets/ardman-2026/0524/02.webp",
+      "assets/ardman-2026/0524/03.webp",
+      "assets/ardman-2026/0524/04.webp",
+      "assets/ardman-2026/0524/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0520",
+    "title": "Хоккейная коробка школы № 181 · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-05",
+    "coating": "",
+    "description": "Замена хоккейной коробки на территории школы.",
+    "photos": [
+      "assets/ardman-2026/0520/01.webp",
+      "assets/ardman-2026/0520/02.webp",
+      "assets/ardman-2026/0520/03.webp",
+      "assets/ardman-2026/0520/04.webp",
+      "assets/ardman-2026/0520/05.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0519",
+    "title": "Детская площадка · Городец",
+    "city": "Городец",
+    "region": "Нижегородская область",
+    "completedAt": "2026-05",
+    "coating": "CRUMB standart",
+    "description": "Устройство резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0519/01.webp",
+      "assets/ardman-2026/0519/02.webp",
+      "assets/ardman-2026/0519/03.webp",
+      "assets/ardman-2026/0519/04.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0509",
+    "title": "Футбольная и волейбольная площадки школы № 84 · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-05",
+    "coating": "Резиновое покрытие",
+    "description": "Устройство резинового покрытия на футбольной площадке и строительство волейбольной площадки.",
+    "photos": [
+      "assets/ardman-2026/0509/01.webp",
+      "assets/ardman-2026/0509/02.webp",
+      "assets/ardman-2026/0509/03.webp",
+      "assets/ardman-2026/0509/04.webp",
+      "assets/ardman-2026/0509/05.webp",
+      "assets/ardman-2026/0509/06.webp",
+      "assets/ardman-2026/0509/07.webp",
+      "assets/ardman-2026/0509/08.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0508",
+    "title": "Воркаут-площадка с уличными тренажёрами",
+    "city": "",
+    "region": "Регион уточняется",
+    "completedAt": "2026-05",
+    "coating": "CRUMB",
+    "description": "Монтаж зелёного резинового покрытия CRUMB на воркаут-площадке.",
+    "photos": [
+      "assets/ardman-2026/0508/01.webp",
+      "assets/ardman-2026/0508/02.webp",
+      "assets/ardman-2026/0508/03.webp",
+      "assets/ardman-2026/0508/04.webp",
+      "assets/ardman-2026/0508/05.webp",
+      "assets/ardman-2026/0508/06.webp",
+      "assets/ardman-2026/0508/07.webp"
+    ]
+  },
+  {
+    "id": "ardman26-0504",
+    "title": "Хоккейная коробка школы № 79 им. Н. А. Зайцева · Нижний Новгород",
+    "city": "Нижний Новгород",
+    "region": "Нижегородская область",
+    "completedAt": "2026-05",
+    "coating": "Резиновое покрытие",
+    "description": "Модернизация хоккейной коробки с покраской бортов и заменой резинового покрытия.",
+    "photos": [
+      "assets/ardman-2026/0504/01.webp",
+      "assets/ardman-2026/0504/02.webp",
+      "assets/ardman-2026/0504/03.webp"
+    ]
+  },
+  {
     "id": "manual-20260922-122235-j4ob",
     "title": "Устройство многослойного резинового покрытия из предварительно-окрашенной крошки на детских площадках в ЖК \"Сахарный Дол\" г. Нижний Новгород.",
     "region": "Нижегородская область",

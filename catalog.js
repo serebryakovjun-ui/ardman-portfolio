@@ -1,6 +1,7 @@
 'use strict';
 const cleanTitle=o=>o.title.split('#')[0].replace(/Более подробную информацию[\s\S]*/i,'').replace(/^Закончены работы по /i,'').replace(/^Закончен монтаж/i,'Монтаж').trim();
 function cardTitle(o){
+  if(o.id?.startsWith("ardman26-"))return o.title;
   const full=cleanTitle(o);
   const kind=/хоккейск|хоккейной коробк/i.test(full)?'Хоккейная площадка':/бегов[^,.]{0,28}дорожк/i.test(full)?'Беговая дорожка':/детск[^,.]{0,28}площадк/i.test(full)?'Детская площадка':/спорт[^,.]{0,28}площадк/i.test(full)?'Спортивная площадка':/стадион/i.test(full)?'Стадион':'Резиновое покрытие';
   const named=full.match(/(?:ЖК|стадион[еа]?|парк[еа]?|школ[еы]|ФОК)[^.,;#]{0,52}/i)?.[0]?.trim();
