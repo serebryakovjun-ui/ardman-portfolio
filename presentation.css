@@ -1,0 +1,56 @@
+.deck-btn,.deck-pick,#deck button,#deck input{font:inherit;box-sizing:border-box}
+.deck-btn,.deck-pick,#deck button{border:0;cursor:pointer;background:#24352e;color:white;font-size:14px;font-weight:600;line-height:1.25;border-radius:12px;padding:12px 16px}
+.deck-btn{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;background:#f3ce73;color:#1b3029}
+.deck-btn svg{width:18px;height:18px}
+.deck-slot{position:relative;min-width:0;display:grid}
+.deck-slot>.card{height:100%;width:100%;margin:0;min-width:0;align-content:start}
+.deck-pick{background:#fffe;color:#192f26;position:absolute;top:11px;right:11px;box-shadow:0 2px 14px #0002;z-index:3;display:flex;align-items:center;gap:5px;padding:10px 12px;border:1px solid #fff9}
+.deck-pick[aria-pressed=true],.deck-btn[aria-pressed=true]{background:#24352e;color:#fff}
+.deck-slot:has([aria-pressed=true])>.card{outline:3px solid #cc9b38;outline-offset:-1px}
+.deck-btn:hover,.deck-pick:hover,#deck button:not(:disabled):hover{filter:brightness(.93)}
+.deck-detail{margin:8px 0}
+#deck{position:fixed;inset:0;margin:auto;padding:0;width:min(820px,96vw);max-width:96vw;height:auto;max-height:92dvh;background:#f6f7f2;color:#23372e;border:0;border-radius:20px;box-shadow:0 20px 80px #06120a45;overflow:hidden}
+#deck[open]{display:flex;flex-direction:column}
+#deck::backdrop{background:#0d221db5;backdrop-filter:blur(4px)}
+body:has(#deck[open]){overflow:hidden}
+#deck [hidden]{display:none!important}
+#deck .dk-head,#deck .dk-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:white;padding:18px 24px;border-bottom:1px solid #dfe4dc}
+#deck .dk-bottom{border-top:1px solid #dfe4dc;border-bottom:none;padding-bottom:max(18px,env(safe-area-inset-bottom))}
+#deck h2{color:#24352e;font-size:clamp(22px,3vw,30px);letter-spacing:-.04em;margin:0}
+#deck .dk-body{padding:18px 24px;overflow:auto;overscroll-behavior:contain}
+#deck .dk-caption,#deck label{font-size:13px;font-weight:550;line-height:1.45;color:#546459}
+#deck .dk-caption{margin:8px 0 15px}
+#deck input{display:block;width:100%;padding:11px 12px;margin:6px 0;border-radius:10px;border:1px solid #c8d3c8;font-size:16px;background:#fff;color:#20372d}
+#deck .dk-light{background:#edf1eb;color:#213b30}
+#deck .dk-primary{background:#f2cd72;color:#142a21}
+#deck button:disabled{opacity:.42;cursor:default}
+#deck .dk-row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#deck .dk-item{background:white;border:1px solid #dce2da;border-radius:14px;padding:15px;margin-top:12px}
+#deck .dk-item strong{flex:1;min-width:110px;line-height:1.35;overflow-wrap:anywhere;font-size:16px}
+#deck .dk-item .dk-light,#dk-close{width:36px;height:36px;padding:0;font-size:19px}
+#deck .dk-images{display:flex;gap:8px;overflow:auto;margin-top:14px;padding:3px}
+#deck .dk-thumb{position:relative;flex:0 0 86px;height:67px;padding:0;overflow:hidden;background:#dfe4dc;border-radius:8px}
+#deck .dk-thumb img{width:100%;height:100%;object-fit:cover}
+#deck .dk-thumb[aria-pressed=true]{outline:3px solid #edbc4b}
+#deck .dk-thumb span{position:absolute;background:#f7ce6f;color:#172e22;left:4px;top:4px;min-width:20px;border-radius:6px;padding:2px}
+#deck .dk-thumb span:empty{display:none}
+#dk-progress{width:100%;color:#724b11;font-size:14px}
+#dk-progress:empty{display:none}
+#deck .dk-preview{width:100%;display:block;border-radius:10px;margin-bottom:12px}
+#deck .dk-nav{display:flex;justify-content:center;align-items:center;gap:12px}
+#deck a{color:#20382c;font-weight:bold}
+.deck-launch{margin:8px 0}
+@media(max-width:600px){
+#deck .dk-head,#deck .dk-body,#deck .dk-bottom{padding:12px}
+#deck .dk-item{padding:10px}
+#deck .dk-item strong{flex:1 0 100%;font-size:15px}
+#deck button{padding:11px;font-size:13px}
+#deck #dk-close{padding:0;font-size:20px}
+#deck .dk-bottom{gap:7px;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+#deck .dk-bottom>.dk-row{width:100%}
+#deck .dk-bottom button{flex-grow:1}
+#deck .dk-body{max-height:60dvh}
+}
+#dk-float{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));right:clamp(12px,4vw,70px);z-index:90;box-shadow:0 6px 26px #15251c40;border:1px solid #fff9;border-radius:30px;padding:14px 19px}
+#dk-float[hidden]{display:none}
+body:has(#dk-float:not([hidden])) main{padding-bottom:86px}
